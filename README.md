@@ -1,119 +1,220 @@
-# Hi there, I'm Om Ruikar 👋
+<!-- ===== Header banner ===== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b6b5c,50:1f5f99,100:5b3fb5&height=200&section=header&text=Om%20Ruikar&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Python%20%26%20AI%2FML%20Developer&descSize=20&descAlignY=58&animation=fadeIn" alt="Om Ruikar, Python and AI/ML Developer" width="100%" />
+</p>
 
-### Python & AI/ML Developer | Generative AI, AI Agents, RAG, Computer Vision
+<!-- ===== Typing line ===== -->
+<p align="center">
+  <a href="https://github.com/ommii7">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=3FB8A3&center=true&vCenter=true&width=720&lines=I+build+AI+agents+and+LLM+chatbots+with+n8n;RAG+apps+in+Python+with+LangChain+%2B+FAISS;Computer+Vision+with+YOLO+%2B+OpenCV;REST+APIs+with+FastAPI+and+Flask;SAP+ERP+process+automation+with+AI" alt="What I build" />
+  </a>
+</p>
 
-Computer Science graduate (B.Sc, 2026) with industry experience as an AI & ML Intern. I build AI agents and LLM-powered chatbots with n8n, Retrieval-Augmented Generation (RAG) applications in Python, and REST APIs with Flask and FastAPI. I also have process-level knowledge of SAP ERP (Sales, Purchasing, Inventory, HRMS, Finance) and how AI can automate it.
+<!-- ===== Contact badges ===== -->
+<p align="center">
+  <a href="mailto:omruikar60@gmail.com"><img src="https://img.shields.io/badge/Email-omruikar60%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-Om_Ruikar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/Location-Kopargaon%2C_India-0b6b5c?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+  <img src="https://komarev.com/ghpvc/?username=ommii7&label=Profile%20views&color=5b3fb5&style=for-the-badge" alt="Profile views" />
+</p>
 
-📍 Kopargaon, India &nbsp;·&nbsp; 📫 omruikar60@gmail.com
+<p align="center">
+  <img src="https://img.shields.io/badge/Open_to_work-Python_·_Generative_AI_·_AI_Agents_·_ML-1d7a3e?style=for-the-badge" alt="Open to work" />
+</p>
 
 ---
 
-## 🧠 What I work on
+## 👨‍💻 About me
 
-- **Generative AI and LLMs:** AI agents, tool / function calling, chatbots, prompt engineering
-- **RAG:** document ingestion, embeddings, FAISS vector search, answers with sources
-- **Automation:** n8n workflows with AI Agent, Chat Trigger, Webhook, Schedule and HTTP Request nodes
-- **Computer Vision:** object detection with YOLO, OpenCV image pipelines
-- **Backend:** REST APIs with FastAPI and Flask, JWT authentication, role-based access
-- **Research:** competitor analysis, parameter-based scoring, feature matrices, gap analysis
+```python
+class OmRuikar:
+    role       = "Python & AI/ML Developer"
+    education  = "B.Sc Computer Science, 2026 (CGPA 7.77)"
+    location   = "Kopargaon, India"
+
+    builds     = ["AI agents", "LLM chatbots", "RAG applications", "REST APIs"]
+    works_with = ["Python", "n8n", "LangChain", "FAISS", "FastAPI", "YOLO", "OpenCV"]
+    knows      = ["SAP ERP processes: SD, MM, Inventory, HCM, FI"]
+    strengths  = ["Competitor research", "Gap analysis", "Problem solving"]
+
+    def currently(self):
+        return "Building AI agents that automate business processes"
+```
+
+Computer Science graduate with industry experience as an AI & ML Intern. I build AI agents and LLM-powered chatbots with n8n, Retrieval-Augmented Generation (RAG) applications in Python, and REST APIs with Flask and FastAPI.
 
 ---
 
-## 🚀 Tech Stack & Tools
+## 🧠 What I do
 
-**Languages & Databases**
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 Generative AI & Agents</h3>
+      AI agents with tool / function calling, multi-step workflows (plan → act → check), chatbots with memory, prompt engineering.
+    </td>
+    <td width="50%" valign="top">
+      <h3>📚 RAG Applications</h3>
+      Document ingestion, chunking, embeddings, FAISS vector search, answers with source and page, "I don't know" guardrails.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>👁️ Computer Vision</h3>
+      Object detection with YOLO, OpenCV image pipelines, dataset annotation, model training and evaluation.
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚙️ Backend & APIs</h3>
+      REST APIs with FastAPI and Flask, JWT authentication, role-based access, SQLAlchemy.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏢 SAP ERP + AI</h3>
+      Process-level knowledge of Order-to-Cash, Procure-to-Pay, Inventory, HRMS and Finance, mapped to AI automation use cases.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔎 Research & Analysis</h3>
+      30+ enterprise software vendors evaluated on 12–24 parameter frameworks; feature matrices, mind maps and gap registers.
+    </td>
+  </tr>
+</table>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+---
 
-**Generative AI & Automation**
+## 🚀 Tech stack
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-Vector_Search-0467DF?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-Retrieval_Augmented_Generation-6E40C9?style=for-the-badge)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,c,mysql,postgres,sqlite&theme=dark" alt="Languages and databases" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=fastapi,flask,tensorflow,opencv,html,css,bootstrap&theme=dark" alt="Frameworks and libraries" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,linux,ubuntu,vscode&theme=dark" alt="Tools and platforms" />
+</p>
 
-**Machine Learning & Computer Vision**
-
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLO-Object_Detection-111F68?style=for-the-badge)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-
-**Backend & Web**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![SAP](https://img.shields.io/badge/SAP_ERP-SD_·_MM_·_FI_·_HCM-0FAAFF?style=for-the-badge&logo=sap&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square" alt="FAISS" />
+  <img src="https://img.shields.io/badge/RAG-6E40C9?style=flat-square" alt="RAG" />
+  <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square" alt="YOLO" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Pillow-3776AB?style=flat-square" alt="Pillow" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+  <img src="https://img.shields.io/badge/SAP_ERP-0FAAFF?style=flat-square&logo=sap&logoColor=white" alt="SAP ERP" />
+  <img src="https://img.shields.io/badge/Miro-050038?style=flat-square&logo=miro&logoColor=FFD02F" alt="Miro" />
+</p>
 
 ---
 
 ## 💼 Experience
 
-**AI & ML Intern · Inorbvict Healthcare India Pvt. Ltd.** &nbsp;(Sep 2026 – Dec 2026)
+<details open>
+<summary><b>🤖 AI & ML Intern · Inorbvict Healthcare India Pvt. Ltd.</b> &nbsp;·&nbsp; Sep 2026 – Dec 2026</summary>
+<br>
 
-- Designed and built AI agents in n8n connected to LLMs, with defined goals, system instructions and tools.
-- Developed LLM-powered chatbots with multi-turn memory, fallback replies and hand-off to a human.
-- Researched 30+ enterprise software vendors and scored each on frameworks of 12–24 parameters.
-- Mapped SAP ERP process steps (SD, MM, Inventory, HCM, FI) to AI automation use cases.
+| Area | What I did |
+|---|---|
+| **AI agents (n8n)** | Designed and built AI agents connected to LLMs, with defined goals, system instructions and tools. Built multi-step workflows with tool / function calling that return structured JSON. |
+| **Chatbots (n8n)** | Developed LLM-powered chatbots with multi-turn memory, fallback replies and hand-off to a human. Tested answers against sample question sets. |
+| **Research** | Researched 30+ enterprise software vendors and scored each on frameworks of 12–24 parameters. Prepared mind maps, feature matrices and gap registers. |
+| **SAP ERP** | Studied SD, MM, Inventory, HCM and FI process flows and mapped them to AI automation use cases such as invoice extraction and 3-way matching. |
 
-**Data Science & Machine Learning Intern · The Bright Future-Tech Pvt. Ltd.** &nbsp;(Jan 2026 – Feb 2026)
+`n8n` `Python` `LLM APIs` `Prompt Engineering` `Function Calling` `SAP ERP` `Miro`
+
+</details>
+
+<details>
+<summary><b>📊 Data Science & Machine Learning Intern · The Bright Future-Tech Pvt. Ltd.</b> &nbsp;·&nbsp; Jan 2026 – Feb 2026</summary>
+<br>
 
 - Prepared and preprocessed structured and image datasets with Python, NumPy and Pandas.
-- Ran model evaluation and exploratory analysis on sample datasets.
+- Ran model evaluation and exploratory analysis to validate performance metrics.
+- Worked on code debugging, Git version management and dataset documentation.
+
+`Python` `NumPy` `Pandas` `Git`
+
+</details>
 
 ---
 
-## 🛠️ Projects
+## 🛠️ Featured projects
 
-### 📄 AI Document Q&A Chatbot (RAG-based)
-A chatbot that answers questions from company documents (PDFs, FAQs, policies) and cites the source document and page. It replies "I don't know" when the answer is not in the documents.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3 align="center">📄 AI Document Q&A Chatbot</h3>
+      <p align="center"><i>RAG-based · Oct – Nov 2026</i></p>
+      <p>Answers questions from company PDFs, FAQs and policies, with the source document and page. Replies "I don't know" when the answer is not in the documents.</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square" alt="LangChain" />
+        <img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square" alt="FAISS" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square" alt="Streamlit" />
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">🎓 Student Placement Portal</h3>
+      <p align="center"><i>Backend & REST API · Jan – Apr 2026</i></p>
+      <p>Backend for on-campus and off-campus placements: 12+ REST APIs, JWT authentication and role-based access, handling 500+ student profiles and 50+ recruitment drives.</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
+        <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square" alt="SQLAlchemy" />
+        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square" alt="JWT" />
+      </p>
+      <p align="center"><a href="https://github.com/ommii7/placement-portal"><b>View repository →</b></a></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">🎯 Real-Time Object Detection</h3>
+      <p align="center"><i>Defect inspection · Oct – Dec 2025</i></p>
+      <p>Computer vision pipeline at 30+ FPS with a fine-tuned YOLO model (94% mAP on a 1,500+ image custom dataset), served through a FastAPI REST API.</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+        <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square" alt="YOLO" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+      </p>
+    </td>
+  </tr>
+</table>
 
-`Python` `LangChain` `FAISS` `FastAPI` `Streamlit`
+---
 
-### 🎓 Student Placement Portal (Backend & REST API)
-Backend for on-campus and off-campus placements: 12+ REST APIs, JWT authentication and role-based access for students and admins.
+## 📈 GitHub activity
 
-`Python` `Flask` `SQLAlchemy` `JWT` `SQLite` &nbsp;·&nbsp; [View repository](https://github.com/ommii7/placement-portal)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ommii7&theme=tokyonight&hide_border=true&ring=3FB8A3&fire=3FB8A3&currStreakLabel=3FB8A3" alt="GitHub streak for ommii7" />
+</p>
 
-### 🎯 Smart Real-Time Object Detection & Defect Inspection Pipeline
-A computer vision system that processes video in real time with a fine-tuned YOLO model, served through a FastAPI REST API that returns object coordinates and confidence scores as JSON.
-
-`Python` `OpenCV` `YOLO` `Pillow` `FastAPI`
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ommii7&theme=tokyo-night&hide_border=true&area=true&color=3FB8A3&line=3FB8A3&point=ffffff" alt="Contribution graph for ommii7" width="100%" />
+</p>
 
 ---
 
 ## 🎓 Education
 
-**B.Sc in Computer Science** · Shri Saibaba College, Shirdi · 2023 – 2026 · CGPA 7.77
-
----
-
-## 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ommii7&theme=dark&hide_border=true" alt="GitHub streak for ommii7" />
-</p>
+| Qualification | Institute | Years | Result |
+|---|---|---|---|
+| **B.Sc in Computer Science** | Shri Saibaba College, Shirdi | 2023 – 2026 | CGPA 7.77 |
 
 ---
 
 ## 🤝 Let's connect
 
-- 📫 Email: omruikar60@gmail.com
-- 💼 LinkedIn: [Om Ruikar](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
-- 💬 Open to roles in Python, Generative AI, AI agents and machine learning
+<p align="center">
+  <a href="mailto:omruikar60@gmail.com"><img src="https://img.shields.io/badge/Send_me_an_email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me" /></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
+
+<!-- ===== Footer wave ===== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5b3fb5,50:1f5f99,100:0b6b5c&height=110&section=footer" alt="" width="100%" />
+</p>
