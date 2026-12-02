@@ -262,8 +262,9 @@ Multi-step agents (**plan → act → check**) and memory-based chatbots with to
 </p>
 
 ### ⚡ Recent activity <sub>(auto-updated)</sub>
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
+<!--AUTO:ACTIVITY:START-->
+_No public activity in the last 90 days yet._
+<!--AUTO:ACTIVITY:END-->
 
 ---
 
@@ -285,5 +286,5 @@ Multi-step agents (**plan → act → check**) and memory-based chatbots with to
 </p>
 
 <!--AUTO:UPDATED:START-->
-<p align="center"><sub>🤖 This profile rebuilds itself with GitHub Actions every 3 hours · last refresh 02 Dec 2026, 15:51 IST</sub></p>
+<p align="center"><sub>🤖 This profile rebuilds itself with GitHub Actions every 3 hours · last refresh 02 Dec 2026, 15:55 IST</sub></p>
 <!--AUTO:UPDATED:END-->
