@@ -31,6 +31,13 @@ jobs:
           GH_USER: ${{ github.repository_owner }}
         run: python scripts/update_profile.py
 
+      - name: Build contribution heatmap and thought of the day
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: |
+          if [ -f scripts/extras.py ]; then python scripts/extras.py; fi
+
       - name: Commit if anything changed
         run: |
           git config user.name "github-actions[bot]"
