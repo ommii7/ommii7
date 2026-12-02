@@ -243,6 +243,14 @@ Multi-step agents (**plan → act → check**) and memory-based chatbots with to
 
 ### 🆕 Latest projects <sub>(auto-updated)</sub>
 <!--AUTO:REPOS:START-->
+| 📦 Project | 📝 About | 💻 Language | ⭐ | 🕒 Last push |
+|:--|:--|:--:|:--:|:--:|
+| [**vibeosys-python-assignment**](https://github.com/ommii7/vibeosys-python-assignment) | — | Python | 0 | 2026-09-07 |
+| [**placement-portal**](https://github.com/ommii7/placement-portal) | it is a student off and on campus placement portal | HTML | 0 | 2026-06-17 |
+| [**flask-project**](https://github.com/ommii7/flask-project) | this is a neelkhant custome water bottle supplyer | HTML | 0 | 2026-01-28 |
+| [**neelkhant_custome_bottles-**](https://github.com/ommii7/neelkhant_custome_bottles-) | — | HTML | 0 | 2026-01-28 |
+| [**LocalRepo**](https://github.com/ommii7/LocalRepo) | — | — | 0 | 2025-06-11 |
+| [**omm-demo**](https://github.com/ommii7/omm-demo) | this is my first  git repository | HTML | 0 | 2025-06-11 |
 <!--AUTO:REPOS:END-->
 
 ### 🐍 Contribution snake
@@ -277,4 +285,5 @@ Multi-step agents (**plan → act → check**) and memory-based chatbots with to
 </p>
 
 <!--AUTO:UPDATED:START-->
+<p align="center"><sub>🤖 This profile rebuilds itself with GitHub Actions every 3 hours · last refresh 02 Dec 2026, 15:51 IST</sub></p>
 <!--AUTO:UPDATED:END-->
