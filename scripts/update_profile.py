@@ -4,7 +4,7 @@ Writes:
   assets/header.svg     animated banner with greeting and live stats
   assets/languages.svg  animated language bars
   assets/stats.svg      animated stats cards
-  README.md             the sections between <!--AUTO:...--> markers
+  README.md             the auto-updated sections (latest projects, recent activity, last refresh)
 """
 import datetime
 import html
@@ -69,6 +69,11 @@ for r in own[:30]:
         pass
 total_bytes = sum(lang_bytes.values()) or 1
 top_langs = sorted(lang_bytes.items(), key=lambda x: -x[1])[:6]
+
+try:
+    events = api(f"https://api.github.com/users/{USER}/events/public?per_page=100")
+except Exception:
+    events = []
 
 now = datetime.datetime.now(IST)
 hour = now.hour
@@ -194,6 +199,60 @@ languages = (
     + "".join(bars) + "</svg>\n"
 )
 
+# ---------- recent activity ----------
+def describe(e):
+    repo = e["repo"]["name"]
+    link = f"[{repo}](https://github.com/{repo})"
+    kind = e["type"]
+    p = e.get("payload") or {}
+    if kind == "PushEvent":
+        return "push", repo, p.get("size") or p.get("distinct_size") or len(p.get("commits") or []) or 1
+    if kind == "CreateEvent":
+        what = p.get("ref_type") or "repository"
+        ref = f" <code>{html.escape(p['ref'])}</code> in" if p.get("ref") else ""
+        return "line", repo, f"🆕 Created {what}{ref} {link}"
+    if kind == "WatchEvent":
+        return "line", repo, f"⭐ Starred {link}"
+    if kind == "ForkEvent":
+        return "line", repo, f"🍴 Forked {link}"
+    if kind == "PullRequestEvent":
+        return "line", repo, f"🔀 {str(p.get('action', 'updated')).capitalize()} a pull request in {link}"
+    if kind == "IssuesEvent":
+        return "line", repo, f"📌 {str(p.get('action', 'updated')).capitalize()} an issue in {link}"
+    if kind == "ReleaseEvent":
+        return "line", repo, f"🚀 Published a release in {link}"
+    if kind == "PublicEvent":
+        return "line", repo, f"🌍 Made {link} public"
+    return None
+
+
+activity = []
+for e in events:
+    d = describe(e)
+    if not d:
+        continue
+    day = e["created_at"][:10]
+    kind, repo, value = d
+    last = activity[-1] if activity else None
+    if kind == "push" and last and last["kind"] == "push" and last["repo"] == repo and last["day"] == day:
+        last["n"] += value
+        continue
+    activity.append({"kind": kind, "repo": repo, "n": value if kind == "push" else 0, "text": value if kind == "line" else "", "day": day})
+    if len(activity) >= 8:
+        break
+
+act_lines = []
+for i, a in enumerate(activity, 1):
+    if a["kind"] == "push":
+        s = "s" if a["n"] != 1 else ""
+        text = f"🔨 Pushed {a['n']} commit{s} to [{a['repo']}](https://github.com/{a['repo']})"
+    else:
+        text = a["text"]
+    nice_day = datetime.date.fromisoformat(a["day"]).strftime("%d %b %Y")
+    act_lines.append(f"{i}. {text} <sub>· {nice_day}</sub>")
+if not act_lines:
+    act_lines.append("_No public activity in the last 90 days yet._")
+
 # ---------- README sections ----------
 def put(text, key, content):
     pattern = re.compile(rf"(<!--AUTO:{key}:START-->).*?(<!--AUTO:{key}:END-->)", re.S)
@@ -207,7 +266,9 @@ for r in sorted(own, key=lambda r: r["pushed_at"], reverse=True)[:6]:
 
 readme_path = ROOT / "README.md"
 readme = readme_path.read_text(encoding="utf-8")
+readme = readme.replace("<!--START_SECTION:activity-->", "<!--AUTO:ACTIVITY:START-->").replace("<!--END_SECTION:activity-->", "<!--AUTO:ACTIVITY:END-->")
 readme = put(readme, "REPOS", "\n".join(rows))
+readme = put(readme, "ACTIVITY", "\n".join(act_lines))
 readme = put(readme, "UPDATED", f'<p align="center"><sub>🤖 This profile rebuilds itself with GitHub Actions every 3 hours · last refresh {updated}</sub></p>')
 
 (ROOT / "assets").mkdir(exist_ok=True)
@@ -215,4 +276,4 @@ readme = put(readme, "UPDATED", f'<p align="center"><sub>🤖 This profile rebui
 (ROOT / "assets" / "stats.svg").write_text(stats, encoding="utf-8")
 (ROOT / "assets" / "languages.svg").write_text(languages, encoding="utf-8")
 readme_path.write_text(readme, encoding="utf-8")
-print(f"Updated: {len(own)} repos, {stars} stars, {followers} followers, contributions={contribs}, commits={commits}")
+print(f"Updated: {len(own)} repos, {stars} stars, {followers} followers, contributions={contribs}, commits={commits}, activity={len(act_lines)}")
