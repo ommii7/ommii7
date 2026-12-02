@@ -1,71 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Om Ruikar, AI and ML Developer">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0d1117"/>
-      <stop offset="0.55" stop-color="#0f2a33"/>
-      <stop offset="1" stop-color="#1b1640"/>
+      <stop offset="0" stop-color="#0d1117"/><stop offset="0.55" stop-color="#0f2a33"/><stop offset="1" stop-color="#1b1640"/>
     </linearGradient>
     <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#3fb8a3"/>
-      <stop offset="1" stop-color="#8b7cf6">
-        <animate attributeName="stop-color" values="#8b7cf6;#58a6ff;#8b7cf6" dur="6s" repeatCount="indefinite"/>
-      </stop>
+      <stop offset="1" stop-color="#8b7cf6"><animate attributeName="stop-color" values="#8b7cf6;#58a6ff;#8b7cf6" dur="6s" repeatCount="indefinite"/></stop>
     </linearGradient>
-    <clipPath id="c1"><rect x="80" y="220" height="40" width="0">
-      <animate attributeName="width" values="0;1000;1000;1000;0;0" keyTimes="0;0.09375;0.21875;0.25;0.26;1" dur="16s" begin="0s" repeatCount="indefinite"/></rect></clipPath>
-    <clipPath id="c2"><rect x="80" y="220" height="40" width="0">
-      <animate attributeName="width" values="0;1000;1000;1000;0;0" keyTimes="0;0.09375;0.21875;0.25;0.26;1" dur="16s" begin="4s" repeatCount="indefinite"/></rect></clipPath>
-    <clipPath id="c3"><rect x="80" y="220" height="40" width="0">
-      <animate attributeName="width" values="0;1000;1000;1000;0;0" keyTimes="0;0.09375;0.21875;0.25;0.26;1" dur="16s" begin="8s" repeatCount="indefinite"/></rect></clipPath>
-    <clipPath id="c4"><rect x="80" y="220" height="40" width="0">
-      <animate attributeName="width" values="0;1000;1000;1000;0;0" keyTimes="0;0.09375;0.21875;0.25;0.26;1" dur="16s" begin="12s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="c0"><rect x="80" y="215" height="40" width="0"><animate attributeName="width" values="0;1000;1000;1000;0;0" keyTimes="0;0.0750;0.1750;0.2000;0.2050;1" dur="20s" begin="0s" repeatCount="indefinite"/></rect></clipPath><clipPath id="c1"><rect x="80" y="215" height="40" width="0"><animate attributeName="width" values="0;1000;1000;1000;0;0" keyTimes="0;0.0750;0.1750;0.2000;0.2050;1" dur="20s" begin="4s" repeatCount="indefinite"/></rect></clipPath><clipPath id="c2"><rect x="80" y="215" height="40" width="0"><animate attributeName="width" values="0;1000;1000;1000;0;0" keyTimes="0;0.0750;0.1750;0.2000;0.2050;1" dur="20s" begin="8s" repeatCount="indefinite"/></rect></clipPath><clipPath id="c3"><rect x="80" y="215" height="40" width="0"><animate attributeName="width" values="0;1000;1000;1000;0;0" keyTimes="0;0.0750;0.1750;0.2000;0.2050;1" dur="20s" begin="12s" repeatCount="indefinite"/></rect></clipPath><clipPath id="c4"><rect x="80" y="215" height="40" width="0"><animate attributeName="width" values="0;1000;1000;1000;0;0" keyTimes="0;0.0750;0.1750;0.2000;0.2050;1" dur="20s" begin="16s" repeatCount="indefinite"/></rect></clipPath>
   </defs>
-
-  <!-- background -->
   <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
-
-  <!-- neural network -->
-  <g stroke="#3fb8a3" stroke-opacity="0.22" stroke-width="1.2">
-    <line x1="880" y1="90"  x2="990" y2="120"/><line x1="880" y1="90"  x2="990" y2="180"/><line x1="880" y1="90"  x2="990" y2="240"/>
-    <line x1="880" y1="150" x2="990" y2="120"/><line x1="880" y1="150" x2="990" y2="180"/><line x1="880" y1="150" x2="990" y2="240"/>
-    <line x1="880" y1="210" x2="990" y2="120"/><line x1="880" y1="210" x2="990" y2="180"/><line x1="880" y1="210" x2="990" y2="240"/>
-    <line x1="880" y1="270" x2="990" y2="120"/><line x1="880" y1="270" x2="990" y2="180"/><line x1="880" y1="270" x2="990" y2="240"/>
-    <line x1="990" y1="120" x2="1100" y2="150"/><line x1="990" y1="120" x2="1100" y2="210"/>
-    <line x1="990" y1="180" x2="1100" y2="150"/><line x1="990" y1="180" x2="1100" y2="210"/>
-    <line x1="990" y1="240" x2="1100" y2="150"/><line x1="990" y1="240" x2="1100" y2="210"/>
-  </g>
-  <g fill="#3fb8a3">
-    <circle cx="880" cy="90"  r="7"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="0s"   repeatCount="indefinite"/></circle>
-    <circle cx="880" cy="150" r="7"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="0.3s" repeatCount="indefinite"/></circle>
-    <circle cx="880" cy="210" r="7"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="0.6s" repeatCount="indefinite"/></circle>
-    <circle cx="880" cy="270" r="7"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="0.9s" repeatCount="indefinite"/></circle>
-  </g>
-  <g fill="#58a6ff">
-    <circle cx="990" cy="120" r="8"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="1.2s" repeatCount="indefinite"/></circle>
-    <circle cx="990" cy="180" r="8"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="1.5s" repeatCount="indefinite"/></circle>
-    <circle cx="990" cy="240" r="8"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="1.8s" repeatCount="indefinite"/></circle>
-  </g>
-  <g fill="#8b7cf6">
-    <circle cx="1100" cy="150" r="9"><animate attributeName="r" values="8;11;8" dur="2.4s" begin="2.1s" repeatCount="indefinite"/></circle>
-    <circle cx="1100" cy="210" r="9"><animate attributeName="r" values="8;11;8" dur="2.4s" begin="2.4s" repeatCount="indefinite"/></circle>
-  </g>
-  <!-- signals travelling through the network -->
-  <circle r="4" fill="#ffffff"><animateMotion dur="2.8s" repeatCount="indefinite" path="M880 90 L990 180 L1100 210"/></circle>
-  <circle r="4" fill="#ffffff"><animateMotion dur="3.4s" begin="1s" repeatCount="indefinite" path="M880 270 L990 120 L1100 150"/></circle>
-  <circle r="4" fill="#ffffff"><animateMotion dur="3s" begin="2s" repeatCount="indefinite" path="M880 150 L990 240 L1100 210"/></circle>
-
-  <!-- text -->
-  <text x="80" y="92" font-family="Consolas, 'Fira Code', monospace" font-size="22" fill="#8b949e">&gt; hello world, I'm</text>
-  <text x="80" y="160" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="url(#name)">Om Ruikar</text>
-  <text x="80" y="198" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#c9d1d9">AI / ML Developer  ·  B.Sc Computer Science 2026</text>
-
-  <!-- typing lines -->
-  <g font-family="Consolas, 'Fira Code', monospace" font-size="24" fill="#3fb8a3">
-    <text x="80" y="250" clip-path="url(#c1)">$ building AI agents with n8n + LLMs</text>
-    <text x="80" y="250" clip-path="url(#c2)">$ shipping RAG apps with LangChain + FAISS</text>
-    <text x="80" y="250" clip-path="url(#c3)">$ training YOLO models for real-time vision</text>
-    <text x="80" y="250" clip-path="url(#c4)">$ serving ML models through FastAPI</text>
-  </g>
-
-  <text x="80" y="305" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#8b949e">Python  ·  Generative AI  ·  AI Agents  ·  RAG  ·  Computer Vision  ·  FastAPI  ·  SAP ERP</text>
+  <g stroke="#3fb8a3" stroke-opacity="0.22" stroke-width="1.2"><line x1="880" y1="90" x2="990" y2="120"/><line x1="880" y1="90" x2="990" y2="180"/><line x1="880" y1="90" x2="990" y2="240"/><line x1="880" y1="150" x2="990" y2="120"/><line x1="880" y1="150" x2="990" y2="180"/><line x1="880" y1="150" x2="990" y2="240"/><line x1="880" y1="210" x2="990" y2="120"/><line x1="880" y1="210" x2="990" y2="180"/><line x1="880" y1="210" x2="990" y2="240"/><line x1="880" y1="270" x2="990" y2="120"/><line x1="880" y1="270" x2="990" y2="180"/><line x1="880" y1="270" x2="990" y2="240"/><line x1="990" y1="120" x2="1100" y2="150"/><line x1="990" y1="120" x2="1100" y2="210"/><line x1="990" y1="180" x2="1100" y2="150"/><line x1="990" y1="180" x2="1100" y2="210"/><line x1="990" y1="240" x2="1100" y2="150"/><line x1="990" y1="240" x2="1100" y2="210"/></g><circle cx="880" cy="90" r="8" fill="#3fb8a3"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="880" cy="150" r="8" fill="#3fb8a3"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="0.3s" repeatCount="indefinite"/></circle><circle cx="880" cy="210" r="8" fill="#3fb8a3"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="0.6s" repeatCount="indefinite"/></circle><circle cx="880" cy="270" r="8" fill="#3fb8a3"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="0.9s" repeatCount="indefinite"/></circle><circle cx="990" cy="120" r="8" fill="#58a6ff"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="1.2s" repeatCount="indefinite"/></circle><circle cx="990" cy="180" r="8" fill="#58a6ff"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="1.5s" repeatCount="indefinite"/></circle><circle cx="990" cy="240" r="8" fill="#58a6ff"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="1.8s" repeatCount="indefinite"/></circle><circle cx="1100" cy="150" r="8" fill="#8b7cf6"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="2.1s" repeatCount="indefinite"/></circle><circle cx="1100" cy="210" r="8" fill="#8b7cf6"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="2.4s" repeatCount="indefinite"/></circle><circle r="4" fill="#ffffff"><animateMotion dur="2.8s" begin="0s" repeatCount="indefinite" path="M880 90 L990 180 L1100 210"/></circle><circle r="4" fill="#ffffff"><animateMotion dur="3.4s" begin="1s" repeatCount="indefinite" path="M880 270 L990 120 L1100 150"/></circle><circle r="4" fill="#ffffff"><animateMotion dur="3.0s" begin="2s" repeatCount="indefinite" path="M880 150 L990 240 L1100 210"/></circle>
+  <text x="80" y="88" font-family="Consolas, 'Fira Code', monospace" font-size="21" fill="#8b949e">&gt; Good afternoon from India, I'm</text>
+  <text x="80" y="155" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="url(#name)">Om Ruikar</text>
+  <text x="80" y="192" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#c9d1d9">AI / ML Developer  ·  B.Sc Computer Science 2026</text>
+  <g font-family="Consolas, 'Fira Code', monospace" font-size="24" fill="#3fb8a3"><text x="80" y="245" clip-path="url(#c0)">$ building AI agents with n8n + LLMs</text><text x="80" y="245" clip-path="url(#c1)">$ shipping RAG apps with LangChain + FAISS</text><text x="80" y="245" clip-path="url(#c2)">$ training YOLO models for real-time vision</text><text x="80" y="245" clip-path="url(#c3)">$ serving ML models through FastAPI</text><text x="80" y="245" clip-path="url(#c4)">$ automating SAP ERP processes with AI</text></g>
+  <text x="80" y="300" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#8b949e">Python  ·  Generative AI  ·  AI Agents  ·  RAG  ·  Computer Vision  ·  FastAPI  ·  SAP ERP</text>
+  <circle cx="86" cy="318" r="4" fill="#3fb8a3"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+  <text x="98" y="322" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#6e7681">live · auto-updated 02 Dec 2026, 15:48 IST</text>
 </svg>
