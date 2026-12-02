@@ -66,6 +66,16 @@ class OmRuikar:
 
 ---
 
+<!--AUTO:THOUGHT:START-->
+<p align="center">
+  <b>💡 Thought of the day</b><br/>
+  <i>“Code is like humor. When you have to explain it, it&#x27;s bad.”</i><br/>
+  <sub>— Cory House · changes every day</sub>
+</p>
+<!--AUTO:THOUGHT:END-->
+
+---
+
 ## 🧠 How I Build AI Systems
 
 <details open>
@@ -241,6 +251,13 @@ Multi-step agents (**plan → act → check**) and memory-based chatbots with to
   <img src="https://streak-stats.demolab.com?user=ommii7&theme=tokyonight&hide_border=true&ring=3FB8A3&fire=3FB8A3&currStreakLabel=3FB8A3"/>
 </p>
 
+### 🟩 Contribution heatmap <sub>(auto-updated)</sub>
+<!--AUTO:HEATMAP:START-->
+<p align="center">
+  <img src="assets/heatmap.svg" width="100%" alt="Contribution heatmap"/>
+</p>
+<!--AUTO:HEATMAP:END-->
+
 ### 🆕 Latest projects <sub>(auto-updated)</sub>
 <!--AUTO:REPOS:START-->
 | 📦 Project | 📝 About | 💻 Language | ⭐ | 🕒 Last push |
@@ -286,5 +303,5 @@ _No public activity in the last 90 days yet._
 </p>
 
 <!--AUTO:UPDATED:START-->
-<p align="center"><sub>🤖 This profile rebuilds itself with GitHub Actions every 3 hours · last refresh 02 Dec 2026, 15:55 IST</sub></p>
+<p align="center"><sub>🤖 This profile rebuilds itself with GitHub Actions every 3 hours · last refresh 02 Dec 2026, 16:43 IST</sub></p>
 <!--AUTO:UPDATED:END-->
