@@ -1,9 +1,8 @@
-<!-- ================= ANIMATED BANNER (stored in this repo) ================= -->
+<!-- ================= LIVE BANNER (rebuilt every 3 hours by scripts/update_profile.py) ================= -->
 <p align="center">
   <img src="assets/header.svg" width="100%" alt="Om Ruikar, AI and ML Developer"/>
 </p>
 
-<!-- ================= BADGES ================= -->
 <p align="center">
   <a href="mailto:omruikar60@gmail.com"><img src="https://img.shields.io/badge/Gmail-omruikar60-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-Om%20Ruikar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -12,6 +11,12 @@
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/🟢%20Open%20to%20Work-AI%20%2F%20ML%20%7C%20GenAI%20%7C%20Python-1d7a3e?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/📍%20Kopargaon-India-0f2a33?style=for-the-badge"/>
+</p>
+
+<!-- Live stats cards, rebuilt every 3 hours -->
+<p align="center">
+  <img src="assets/stats.svg" alt="Live GitHub stats"/>
 </p>
 
 ---
@@ -22,7 +27,7 @@
 <tr>
 <td width="58%" valign="top">
 
-```python
+~~~python
 class OmRuikar:
     def __init__(self):
         self.role       = "AI / ML Developer"
@@ -42,7 +47,7 @@ class OmRuikar:
 
     def current_focus(self):
         return "Building AI agents that automate real business processes 🤖"
-```
+~~~
 
 </td>
 <td width="42%" valign="top">
@@ -58,6 +63,60 @@ class OmRuikar:
 </td>
 </tr>
 </table>
+
+---
+
+## 🧠 How I Build AI Systems
+
+<details open>
+<summary><b>📚 RAG pipeline: answers from company documents</b></summary>
+<br/>
+
+~~~mermaid
+flowchart LR
+    A["📄 PDFs, FAQs, policies"] --> B["✂️ Clean and chunk"]
+    B --> C["🔢 Embeddings"]
+    C --> D[("🗄️ FAISS vector store")]
+    Q["🙋 User question"] --> E["🔎 Semantic search"]
+    D --> E
+    E --> F["🧠 LLM + prompt template"]
+    F --> G{"Answer in documents?"}
+    G -- Yes --> H["✅ Answer with source and page"]
+    G -- No --> I["🤷 I don't know"]
+~~~
+
+</details>
+
+<details>
+<summary><b>🤖 n8n AI agent: plan → act → check</b></summary>
+<br/>
+
+~~~mermaid
+flowchart LR
+    T["⚡ Trigger: webhook, schedule, chat"] --> A["🤖 AI Agent node"]
+    A --> M[("🧠 Memory")]
+    A --> P["📝 Plan"]
+    P --> X["🛠️ Act: tools and HTTP requests"]
+    X --> C{"✔️ Check result"}
+    C -- Retry --> P
+    C -- Done --> O["📦 Structured JSON output"]
+~~~
+
+</details>
+
+<details>
+<summary><b>🎯 Real-time defect detection</b></summary>
+<br/>
+
+~~~mermaid
+flowchart LR
+    V["🎥 Video stream"] --> P["🧹 Preprocess: denoise, resize"]
+    P --> Y["🎯 Fine-tuned YOLO"]
+    Y --> F["⚡ FastAPI endpoint"]
+    F --> J["📦 JSON: boxes and confidence"]
+~~~
+
+</details>
 
 ---
 
@@ -130,7 +189,7 @@ class OmRuikar:
 
 Ask questions about company PDFs, FAQs and policies; get answers with **source and page**. Says *"I don't know"* instead of hallucinating.
 
-`Python` `LangChain` `FAISS` `FastAPI` `Streamlit`
+<code>Python</code> <code>LangChain</code> <code>FAISS</code> <code>FastAPI</code> <code>Streamlit</code>
 
 </td>
 <td width="50%" valign="top">
@@ -140,7 +199,7 @@ Ask questions about company PDFs, FAQs and policies; get answers with **source a
 
 Defect inspection at **30+ FPS** with a fine-tuned **YOLO** model: **94% mAP** on a **1,500+ image** custom dataset, served via FastAPI in **under 50 ms**.
 
-`Python` `OpenCV` `YOLO` `FastAPI`
+<code>Python</code> <code>OpenCV</code> <code>YOLO</code> <code>FastAPI</code>
 
 </td>
 </tr>
@@ -152,7 +211,7 @@ Defect inspection at **30+ FPS** with a fine-tuned **YOLO** model: **94% mAP** o
 
 **12+ REST APIs** with **JWT + RBAC** for **500+ students** and **50+ drives**; query time cut by **30%**.
 
-`Python` `Flask` `SQLAlchemy` `JWT`
+<code>Python</code> <code>Flask</code> <code>SQLAlchemy</code> <code>JWT</code>
 
 👉 [**View repository**](https://github.com/ommii7/placement-portal)
 
@@ -164,7 +223,7 @@ Defect inspection at **30+ FPS** with a fine-tuned **YOLO** model: **94% mAP** o
 
 Multi-step agents (**plan → act → check**) and memory-based chatbots with tool calling for business and research tasks.
 
-`n8n` `LLM APIs` `Function Calling` `Prompt Engineering`
+<code>n8n</code> <code>LLM APIs</code> <code>Function Calling</code> <code>Prompt Engineering</code>
 
 </td>
 </tr>
@@ -172,11 +231,19 @@ Multi-step agents (**plan → act → check**) and memory-based chatbots with to
 
 ---
 
-## 📊 GitHub Activity
+## 📊 Live GitHub Dashboard
+
+<p align="center">
+  <img src="assets/languages.svg" width="80%" alt="Most used languages"/>
+</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ommii7&theme=tokyonight&hide_border=true&ring=3FB8A3&fire=3FB8A3&currStreakLabel=3FB8A3"/>
 </p>
+
+### 🆕 Latest projects <sub>(auto-updated)</sub>
+<!--AUTO:REPOS:START-->
+<!--AUTO:REPOS:END-->
 
 ### 🐍 Contribution snake
 <p align="center">
@@ -186,7 +253,7 @@ Multi-step agents (**plan → act → check**) and memory-based chatbots with to
   </picture>
 </p>
 
-### ⚡ Recent activity
+### ⚡ Recent activity <sub>(auto-updated)</sub>
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
 
@@ -208,3 +275,6 @@ Multi-step agents (**plan → act → check**) and memory-based chatbots with to
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2a33,50:1f5f99,100:1b1640&height=120&section=footer"/>
 </p>
+
+<!--AUTO:UPDATED:START-->
+<!--AUTO:UPDATED:END-->
