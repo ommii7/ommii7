@@ -69,8 +69,8 @@ class OmRuikar:
 <!--AUTO:THOUGHT:START-->
 <p align="center">
   <b>💡 Thought of the day</b><br/>
-  <i>“The only way to learn a new programming language is by writing programs in it.”</i><br/>
-  <sub>— Dennis Ritchie · changes every day</sub>
+  <i>“Machine learning is the science of getting computers to act without being explicitly programmed.”</i><br/>
+  <sub>— Andrew Ng · changes every day</sub>
 </p>
 <!--AUTO:THOUGHT:END-->
 
@@ -303,5 +303,5 @@ Multi-step agents (**plan → act → check**) and memory-based chatbots with to
 </p>
 
 <!--AUTO:UPDATED:START-->
-<p align="center"><sub>🤖 This profile rebuilds itself with GitHub Actions every 3 hours · last refresh 04 Dec 2026, 23:44 IST</sub></p>
+<p align="center"><sub>🤖 This profile rebuilds itself with GitHub Actions every 3 hours · last refresh 05 Dec 2026, 06:39 IST</sub></p>
 <!--AUTO:UPDATED:END-->
