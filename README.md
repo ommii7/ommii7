@@ -69,8 +69,8 @@ class OmRuikar:
 <!--AUTO:THOUGHT:START-->
 <p align="center">
   <b>💡 Thought of the day</b><br/>
-  <i>“Programs must be written for people to read, and only incidentally for machines to execute.”</i><br/>
-  <sub>— Harold Abelson · changes every day</sub>
+  <i>“Make it work, make it right, make it fast.”</i><br/>
+  <sub>— Kent Beck · changes every day</sub>
 </p>
 <!--AUTO:THOUGHT:END-->
 
@@ -303,5 +303,5 @@ Multi-step agents (**plan → act → check**) and memory-based chatbots with to
 </p>
 
 <!--AUTO:UPDATED:START-->
-<p align="center"><sub>🤖 This profile rebuilds itself with GitHub Actions every 3 hours · last refresh 11 Dec 2026, 11:32 IST</sub></p>
+<p align="center"><sub>🤖 This profile rebuilds itself with GitHub Actions every 3 hours · last refresh 12 Dec 2026, 05:19 IST</sub></p>
 <!--AUTO:UPDATED:END-->
