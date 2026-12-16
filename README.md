@@ -69,8 +69,8 @@ class OmRuikar:
 <!--AUTO:THOUGHT:START-->
 <p align="center">
   <b>💡 Thought of the day</b><br/>
-  <i>“It always seems impossible until it&#x27;s done.”</i><br/>
-  <sub>— Nelson Mandela · changes every day</sub>
+  <i>“Code is like humor. When you have to explain it, it&#x27;s bad.”</i><br/>
+  <sub>— Cory House · changes every day</sub>
 </p>
 <!--AUTO:THOUGHT:END-->
 
@@ -303,5 +303,5 @@ Multi-step agents (**plan → act → check**) and memory-based chatbots with to
 </p>
 
 <!--AUTO:UPDATED:START-->
-<p align="center"><sub>🤖 This profile rebuilds itself with GitHub Actions every 3 hours · last refresh 15 Dec 2026, 17:37 IST</sub></p>
+<p align="center"><sub>🤖 This profile rebuilds itself with GitHub Actions every 3 hours · last refresh 16 Dec 2026, 11:32 IST</sub></p>
 <!--AUTO:UPDATED:END-->
